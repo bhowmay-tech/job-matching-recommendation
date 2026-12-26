@@ -1,0 +1,2 @@
+import test from 'node:test';import assert from 'node:assert/strict';import { matchJobs } from '../src/engine.mjs';
+test('ranks 3D frontend highest for R3F profile', () => { const r = matchJobs('React, TypeScript, Three.js, GSAP, CSS'); assert.equal(r[0].role, 'Creative 3D Frontend Developer'); assert.ok(r[0].fitScore >= 75); });
